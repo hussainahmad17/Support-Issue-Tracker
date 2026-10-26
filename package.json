@@ -6,9 +6,9 @@
   "scripts": {
     "install:frontend": "cd frontend && npm install",
     "install:backend": "cd backend && npm install",
-    "build:frontend": "cd frontend && npm run build",
-    "dev:frontend": "node api.js && cd frontend && npm run dev",
-    "dev:backend": "node api.js && cd backend && npm run dev"
+    "build:frontend": "node init && cd frontend && npm run build",
+    "dev:frontend": "node init && cd frontend && npm run dev",
+    "dev:backend": "node init && cd backend && npm run dev"
   },
   "engines": {
     "node": "20.x"
